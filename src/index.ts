@@ -34,8 +34,6 @@ md.use((md: MarkdownExit) => {
 async function render() {
   const html = await md.renderAsync(`# Hello World
 
-![This is a placeholder](https://images.unsplash.com/photo-1762707826575-d48c35b9b666)
-![This is a placeholder](https://images.unsplash.com/photo-1762707826575-d48c35b9b666)
 ![This is a placeholder](https://images.unsplash.com/photo-1762707826575-d48c35b9b666)`)
 
   // eslint-disable-next-line no-console
