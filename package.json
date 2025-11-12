@@ -1,0 +1,23 @@
+{
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@10.14.0",
+  "scripts": {
+    "dev": "node src/index.ts",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
+  },
+  "dependencies": {
+    "@unpic/pixels": "^1.3.0",
+    "@unpic/placeholder": "^0.1.2",
+    "blurhash": "^2.0.5",
+    "markdown-exit": "1.0.0-beta.6"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.2.0",
+    "@tsconfig/node-lts": "^22.0.2",
+    "@types/node": "^24.10.1",
+    "eslint": "^9.38.0",
+    "typescript": "^5.9.3"
+  }
+}
